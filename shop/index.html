@@ -16,6 +16,7 @@ body{max-width:800px;}
 
 .tag-function:has(input:checked) main div {display: none;}
 .tag-function:has(#all:checked) main div,
+.tag-function:has(#apparel:checked) main div[class~="apparel"],
 .tag-function:has(#acrylic:checked) main div[class~="acrylic"],
 .tag-function:has(#badges:checked) main div[class~="badges"],
 .tag-function:has(#stickers:checked) main div[class~="stickers"],
@@ -36,6 +37,7 @@ body{max-width:800px;}
     <h2>tags</h2>
     <span>
       <label><input type="radio" id="all" name="tag" checked="">all</label>
+      <label><input type="radio" id="apparel" name="tag">apparel</label>
       <label><input type="radio" id="acrylic" name="tag">acrylic</label>
       <label><input type="radio" id="badges" name="tag">badges</label>
       <label><input type="radio" id="stickers" name="tag">stickers</label>
@@ -48,12 +50,34 @@ body{max-width:800px;}
   <section>
     <span style="background:#ffffff;">
       <label><input type="radio" id="all" name="tag" checked="">all</label>
+      <label><input type="radio" id="apparel" name="tag">apparel</label>
       <label><input type="radio" id="acrylic" name="tag">acrylic</label>
       <label><input type="radio" id="badges" name="tag">badges</label>
       <label><input type="radio" id="stickers" name="tag">stickers</label>
       <label><input type="radio" id="prints" name="tag">prints</label>
     </span>
     <section class="main-scroll-box">
+	<div class="apparel">
+	    <table>
+		  <tr>
+		    <td style="width:100px;"><img src="../media/shop/apparel/shirt_moreamenplease.jpg" alt="" loading="lazy"></td>
+		    <td style="width:100px;"></td>
+		    <td style="width:100px;"></td>
+		    <td style="width:100px;"></td>
+		  </tr>
+		  <tr>
+		    <td><b>more amen please t-shirt</b><br>$8.00</td>
+			<td></td>
+			<td></td>
+			<td></td>
+		  </tr>
+		  <tr>
+		    <td><a href="https://square.link/u/W8TkSZic" target="_parent"><label>詳細</label></a></td>
+		    <td></td>
+		    <td></td>
+		    <td></td>
+		</table>
+	  </div>
 	  <div class="badges">
 	    <table>
 		  <tr>
@@ -74,7 +98,8 @@ body{max-width:800px;}
 		    <td><a href="https://square.link/u/6RxtOun3" target="_parent"><label>詳細</label></a></td>
 		    <td><a href="https://square.link/u/sXBUblEm" target="_parent"><label>詳細</label></a></td>
 		</table>
-	  </div><div class="badges">
+	  </div>
+	  <div class="badges">
 	    <table>
 		  <tr>
 		    <td style="width:100px;"><img src="../media/shop/tinbadges//danganronpa/chibigami.png" alt="" id="tadc_stupidcafe" loading="lazy"></td>
